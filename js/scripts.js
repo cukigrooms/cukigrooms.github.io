@@ -57,32 +57,83 @@ window.addEventListener('DOMContentLoaded', event => {
 
 });
 
+document.addEventListener('DOMContentLoaded', () => {
+    const storageKey = 'cukigrooms.instagram-consent';
+    const panel = document.getElementById('instagram-consent');
+    const bar = document.getElementById('instagram-consent-bar');
+    const status = document.getElementById('instagram-consent-status');
+    const allow = document.getElementById('instagram-allow');
+    const deny = document.getElementById('instagram-deny');
+    const revoke = document.getElementById('instagram-revoke');
+    const feed = document.getElementById('instagram-feed');
+    const widget = document.getElementById('instagram-widget');
 
- document.addEventListener('DOMContentLoaded', function() {
-    // Create a MutationObserver to detect changes in the DOM
-    const observer = new MutationObserver(function(mutationsList, observer) {
-        mutationsList.forEach(function(mutation) {
-            // Look for the specific element with the combined classes
-            const poweredByButton = document.querySelector('.feed-powered-by-es.es-widget-branding.es-widget-branding-slider');
-            const brandingText = document.querySelector('.es-widget-branding-text');
-            const brandingImage = document.querySelector('img[src="https://embedsocial.com/cdn/icon/embedsocial-logo.webp"]');
-    
-            if (poweredByButton) {
-                poweredByButton.style.setProperty('display', 'none', 'important'); // Force display: none with !important
-            }
-            if (brandingText) {
-                brandingText.style.setProperty('display', 'none', 'important'); // Force display: none with !important
-            }
-            if (brandingImage) {
-                brandingImage.style.setProperty('display', 'none', 'important'); // Force display: none with !important
-            }
-            
+    function readChoice() {
+        try {
+            return localStorage.getItem(storageKey);
+        } catch {
+            return null;
+        }
+    }
+
+    function saveChoice(choice) {
+        try {
+            localStorage.setItem(storageKey, choice);
+        } catch {
+            // The choice still applies on this page if storage is unavailable.
+        }
+    }
+
+    function denyFeed() {
+        bar.hidden = true;
+        status.textContent = 'Instagram kolačići nisu dopušteni.';
+        deny.disabled = true;
+    }
+
+    function loadFeed() {
+        bar.hidden = true;
+        panel.hidden = true;
+        revoke.hidden = false;
+        feed.append(widget.content.cloneNode(true));
+
+        const script = document.createElement('script');
+        script.src = 'https://embedsocial.com/cdn/ht.js';
+        script.addEventListener('error', () => {
+            panel.hidden = false;
+            allow.disabled = true;
+            deny.disabled = true;
+            status.textContent = 'Instagram feed trenutačno nije dostupan. Objave možeš otvoriti na Instagramu.';
         });
+        document.head.append(script);
+    }
+
+    function allowInstagram() {
+        saveChoice('allowed');
+        loadFeed();
+    }
+
+    function denyInstagram() {
+        saveChoice('denied');
+        denyFeed();
+    }
+
+    allow.addEventListener('click', allowInstagram);
+    deny.addEventListener('click', denyInstagram);
+    document.getElementById('instagram-bar-allow').addEventListener('click', allowInstagram);
+    document.getElementById('instagram-bar-deny').addEventListener('click', denyInstagram);
+
+    revoke.addEventListener('click', () => {
+        saveChoice('denied');
+        // Reload without the vendor script and its event handlers.
+        window.location.reload();
     });
 
-    // Start observing the body for changes (added child elements)
-    observer.observe(document.body, { childList: true, subtree: true });
-
-    // Optional: Disconnect after 2.5 seconds (optional for cleanup)
-    setTimeout(() => observer.disconnect(), 2500);  // Stop observing after 2.5 seconds
+    const choice = readChoice();
+    if (choice === 'allowed') {
+        loadFeed();
+    } else if (choice === 'denied') {
+        denyFeed();
+    } else {
+        bar.hidden = false;
+    }
 });

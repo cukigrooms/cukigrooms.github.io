@@ -10997,6 +10997,15 @@ header.masthead .masthead-heading {
     margin-bottom: 4rem;
   }
 }
+#galerija .instagram-consent-bar {
+  position: fixed;
+  inset: auto 1rem 1rem;
+  z-index: 1040;
+  max-width: 40rem;
+  margin-inline: auto;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
 #galerija .gallery-box {
   position: relative;
   display: block;
@@ -11051,14 +11060,12 @@ header.masthead .masthead-heading {
   padding: 3rem;
   text-align: justify;
 }
-#o-meni .about-me-img {
-  min-height: 35rem;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-}
-#o-meni .about-me-img.certifikat-bg {
-  background-position: center bottom;
+#o-meni .about-me-img img {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  height: auto;
+  margin-inline: auto;
 }
 @media (max-width: 768px) {
   #o-meni {
@@ -11079,9 +11086,6 @@ header.masthead .masthead-heading {
     font-size: 1.05rem !important;
     line-height: 1.6;
     text-align: left;
-  }
-  #o-meni .about-me-img {
-    min-height: 24rem;
   }
 }
 
