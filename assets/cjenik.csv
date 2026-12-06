@@ -1,34 +1,31 @@
 Kategorija,Usluga,Tezina_Velicina,Trenutna_Cijena,Cijena_na_dan_10_09_2026,Napomena
-Dodatno,Rad s agresivnim psom,-,"+ 15€ /sat","+ 15€ /sat",Na cijenu tretmana
-Dodatno,Raspetljavanje neodržavanih pasa,-,"+ 10€ /sat","+ 10€ /sat",Na cijenu tretmana
-Dodatno,Kupka protiv buha,-,"+ 7€","+ 7€",Na cijenu tretmana
-Male pasmine,Kupanje,Do 10kg,20€,nema,Kratkodlake
+Dodatno,Rad s agresivnim psom,-,"+ 15€ /sat","+ 15€ /sat","Na cijenu tretmana"
+Dodatno,Raspetljavanje neodržavanih pasa,-,"+ 10€ /sat","+ 10€ /sat","Na cijenu tretmana"
+Dodatno,Kupka protiv buha,-,"+ 7€","+ 7€","Na cijenu tretmana"
+Male pasmine,Kupanje + uređivanje,Do 10kg,20€,20€,Kratkodlake
 Male pasmine,Kupanje + izlinjavanje,Do 10kg,25€,25€,Kratkodlake
-Male pasmine,Kupanje + uređivanje,Do 10kg,25€-30€,20€,Kratkodlake
-Male pasmine,Kupanje + izlinjavanje,Do 10kg,35€,30€,Dugodlake
-Male pasmine,Kupanje + uređivanje,Do 10kg,30€-35€,25€,Dugodlake
-Male pasmine,Kupanje + izlinjavanje + uređivanje,Do 10kg,40€,nema,Dugodlake
-Male pasmine,Kupanje + šišanje,Do 10kg,40€-50€,35€-40€,Dugodlake (ovisno o zapetljanosti)
-Male pasmine,Redovito održavanje šišanja svaka 4 tjedna,Do 10kg,30€,30€,Dugodlake
-Male pasmine,Redovito održavanje šišanja svakih 6 tjedana,Do 10kg,35€,nema,Dugodlake
+Male pasmine,Kupanje + šišanje,Do 10kg,30€,30€,Kratkodlake
+Male pasmine,Redovito održavanje šišanja,Do 10kg,25€,25€,Kratkodlake (dolazak 4-6 tjedana)
+Male pasmine,Kupanje + uređivanje,Do 10kg,25€,25€,Dugodlake
+Male pasmine,Kupanje + izlinjavanje,Do 10kg,30€,30€,Dugodlake
+Male pasmine,Kupanje + šišanje,Do 10kg,35-40€,35-40€,Dugodlake (ovisno o zapetljanosti)
+Male pasmine,Redovito održavanje šišanja,Do 10kg,30€,30€,Dugodlake (dolazak 4-6 tjedana)
+Srednje pasmine,Kupanje + uređivanje,Do 20kg,30€,30€,Kratkodlake
 Srednje pasmine,Kupanje + izlinjavanje,Do 20kg,35€,35€,Kratkodlake
-Srednje pasmine,Kupanje + uređivanje,Do 20kg,35€,30€,Kratkodlake
-Srednje pasmine,Kupanje + izlinjavanje + uređivanje,Do 20kg,40€,nema,Kratkodlake
+Srednje pasmine,Kupanje + šišanje,Do 20kg,40€,40€,Kratkodlake
+Srednje pasmine,Redovito održavanje šišanja,Do 20kg,35€,35€,Kratkodlake (dolazak 4-6 tjedana)
+Srednje pasmine,Kupanje + uređivanje,Do 20kg,35€,35€,Dugodlake
 Srednje pasmine,Kupanje + izlinjavanje,Do 20kg,40€,40€,Dugodlake
-Srednje pasmine,Kupanje + uređivanje,Do 20kg,40€,35€,Dugodlake
-Srednje pasmine,Kupanje + izlinjavanje + uređivanje,Do 20kg,45€-55€,nema,Dugodlake (ovisno o zapetljanosti i duljini i gustoći dlake)
-Srednje pasmine,Kupanje + šišanje,Do 20kg,45€-65€,40€-50€,Dugodlake (ovisno o zapetljanosti i duljini i gustoći dlake)
-Srednje pasmine,Redovito održavanje šišanja svaka 4 tjedna,Do 20kg,40€-50€,40€,Dugodlake
-Srednje pasmine,Redovito održavanje šišanja svakih 6 tjedana,Do 20kg,50€-60€,nema,Dugodlake
+Srednje pasmine,Kupanje + šišanje,Do 20kg,45-50€,45-50€,Dugodlake (ovisno o zapetljanosti)
+Srednje pasmine,Redovito održavanje šišanja,Do 20kg,40€,40€,Dugodlake (dolazak 4-6 tjedana)
+Velike pasmine,Kupanje + uređivanje,Do 30kg,40€,40€,Kratkodlake
 Velike pasmine,Kupanje + izlinjavanje,Do 30kg,50€,50€,Kratkodlake
-Velike pasmine,Kupanje + uređivanje,Do 30kg,50€,40€,Kratkodlake
-Velike pasmine,Kupanje + izlinjavanje + uređivanje,Do 30kg,55€,nema,Kratkodlake
-Velike pasmine,Kupanje + izlinjavanje,Do 30kg,60€,55€,Dugodlake
-Velike pasmine,Kupanje + uređivanje,Do 30kg,60€,45€,Dugodlake
-Velike pasmine,Kupanje + izlinjavanje + uređivanje,Do 30kg,65€-80€,nema,Dugodlake (ovisno o zapetljanosti i duljini i gustoći dlake)
-Velike pasmine,Kupanje + šišanje,Do 30kg,75€-95€,65€-75€,Dugodlake (ovisno o zapetljanosti i duljini i gustoći dlake)
-Velike pasmine,Redovito održavanje šišanja svaka 4 tjedna,Do 30kg,70€-80€,60€,Dugodlake
-Velike pasmine,Redovito održavanje šišanja svakih 6 tjedana,Do 30kg,80€-90€,nema,Dugodlake
-Zasebne usluge,Skraćivanje noktiju,-,5€-10€,5€-10€,Ovisno o volji psa za suradnju
-Zasebne usluge,Higijena ušiju,-,5€-10€,5€-10€,Ovisno o volji psa za suradnju
-Zasebne usluge,Privikavanje štenaca (3-6mj),Sve pasmine,25€ /6 dolazaka,20€ /6 dolazaka,"Paket uključuje privikavanje štenaca na prostor, kadu, fen, disciplinu na stolu, boravak s drugim psima, skraćivanje noktiju, higijenu ušiju te šišanje ili izlinjavanje"
+Velike pasmine,Kupanje + šišanje,Do 30kg,60€,60€,Kratkodlake
+Velike pasmine,Redovito održavanje šišanja,Do 30kg,55€,55€,Kratkodlake (dolazak 4-6 tjedana)
+Velike pasmine,Kupanje + uređivanje,Do 30kg,45€,45€,Dugodlake
+Velike pasmine,Kupanje + izlinjavanje,Do 30kg,55€,55€,Dugodlake
+Velike pasmine,Kupanje + šišanje,Do 30kg,65-75€,65-75€,Dugodlake (ovisno o zapetljanosti)
+Velike pasmine,Redovito održavanje šišanja,Do 30kg,60€,60€,Dugodlake (dolazak 4-6 tjedana)
+Zasebne usluge,Skraćivanje noktiju,-,5-10€,5-10€,Ovisno o volji psa
+Zasebne usluge,Higijena ušiju,-,5-10€,5-10€,Ovisno o volji psa
+Zasebne usluge,Privikavanje štenaca (3-6mj),Sve pasmine,20€ /6 dolazaka,20€ /6 dolazaka,Paket uključuje prilagodbu, kadu, fen i higijenu
